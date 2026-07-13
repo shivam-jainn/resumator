@@ -1,0 +1,155 @@
+%-------------------------
+% Resume in LaTeX (Compact ATS-friendly version)
+%-------------------------
+
+\documentclass[letterpaper,11pt]{article}
+
+\usepackage[empty]{fullpage}
+\usepackage{titlesec}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+\usepackage{fancyhdr}
+\usepackage[english]{babel}
+\usepackage{tabularx}
+\input{glyphtounicode}
+
+\pagestyle{fancy}
+\fancyhf{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+
+%-------------------------
+% Margins (tight)
+%-------------------------
+\addtolength{\oddsidemargin}{-0.55in}
+\addtolength{\evensidemargin}{-0.55in}
+\addtolength{\textwidth}{1.1in}
+\addtolength{\topmargin}{-0.55in}
+\addtolength{\textheight}{1.1in}
+
+\raggedright
+\raggedbottom
+\pdfgentounicode=1
+\setlength{\tabcolsep}{0in}
+
+%-------------------------
+% Section formatting
+%-------------------------
+\titleformat{\section}
+  {\vspace{-8pt}\scshape\raggedright\large}
+  {}{0em}{}[\titlerule \vspace{-8pt}]
+
+%-------------------------
+% Custom commands
+%-------------------------
+
+\newcommand{\resumeSubHeadingListStart}{
+\begin{itemize}[leftmargin=0pt,label={},itemsep=8pt]
+}
+\newcommand{\resumeSubHeadingListEnd}{\end{itemize}}
+
+\newcommand{\resumeItemListStart}{
+\begin{itemize}[leftmargin=*,itemsep=0pt]
+}
+
+\newcommand{\resumeItemListEnd}{
+  \end{itemize}\vspace{-4pt}
+}
+
+\newcommand{\resumeSubheading}[4]{
+\item
+\textbf{#3} \hfill #2\\
+\textbf{#1} \hfill \textit{#4}
+\vspace{-2pt}
+}
+
+\newcommand{\resumeItem}[1]{
+  \item \small{#1}
+}
+
+\newcommand{\resumeProject}[3]{
+\item
+\textbf{#1} \hfill #3\\
+\textit{#2}
+\vspace{-2pt}
+}
+
+%-------------------------
+% Resume starts here
+%-------------------------
+
+\begin{document}
+
+%-------------------------
+% HEADER
+%-------------------------
+\begin{center}
+{\Large \textbf{Shivam Jain}}\\
+Bengaluru, India \ | \ shivamjain.dev@gmail.com \ | \ +91 88618 30388 \ | \ \href{https://shivamja.in}{shivamja.in}\\
+\href{https://github.com/shivam-jainn}{github.com/shivam-jainn} \ | \ \href{https://linkedin.com/in/shivamjainn}{linkedin.com/in/shivamjainn}
+\end{center}
+\vspace{-8pt}
+
+%-------------------------
+% EXPERIENCE
+%-------------------------
+\section{Experience}
+\resumeSubHeadingListStart
+    \resumeSubheading
+    {MEITY x DMP 25}{Jun 2024 -- Sep 2024}
+    {Open Source Contributor}{India}
+    \resumeItemListStart
+    \resumeItem{\textbf{Built a natural-language-to-SQL querying system} using LLMs and RAG, enabling query generation and execution across multiple SQL databases.}
+    \resumeItemListEnd
+
+    \resumeSubheading
+    {GoQuant}{Jan 2025 -- Present}
+    {Founding Engineer}{Remote}
+    \resumeItemListStart
+    \resumeItem{Deployed and maintained \textbf{27B parameter Qwen MoE model} on \textbf{onprem GPU infrastructure} using vLLM with tensor parallelism.}
+    \resumeItem{Resolved a \textbf{production trading outage} caused by symbol mismatches across Redis, backend, and CCXT, restoring execution within \textbf{45 minutes} by fixing cache invalidation logic.}
+    \resumeItem{\textbf{Eliminated recurring release bugs (8 $\rightarrow$ 0 per cycle)} by planning and redesigning the frontend forms architecture from the ground up and introducing \textbf{600+ unit tests}. Also increased development speed by more than 80\%.}
+    \resumeItem{Developed a backtesting platform using \textbf{Ray and AWS Spot} instances, enabling \textbf{parallel execution of quantitative strategies across historical market data}}
+    \resumeItemListEnd
+
+    \resumeSubheading
+    {Calix}{Jun 2024 -- Jan 2025}
+    {Software Engineer Intern (Cloud \& Automation)}{Bengaluru, India}
+    \resumeItemListStart
+    \resumeItem{\textbf{Improved maintainability of internal engineering tools} by migrating legacy PHP applications to a modern \textbf{React + FastAPI} architecture to maintain Jira automations with CI pipelines.}
+    \resumeItemListEnd
+
+\resumeSubHeadingListEnd
+
+%-----------SKILLS-----------
+\section*{Technical Skills}
+
+
+%-------------------------
+% PROJECTS
+%-------------------------
+\section{Projects}
+\resumeSubHeadingListStart
+    \resumeProject
+    {Floci : The playwright for Infra}{Java, Quarkus, Kubernetes, K3D}{Jun 2026 -- Present}
+    \resumeItemListStart
+    \resumeItem{Built a \textbf{driver-agnostic GKE emulation layer} for a LocalStack GCP platform, enabling standard \textbf{Terraform} and \textbf{gcloud} workflows to provision and manage local Kubernetes environments through a K3D backed runtime.}
+    \resumeItemListEnd
+
+    \resumeProject
+    {Tuna Metrics : Open Source contributions to Tuna project}{Python, Nvidia DGCM}{Nov 2024 -- Present}
+    \resumeItemListStart
+    \resumeItem{Developed \textbf{provider-agnostic GPU fleet observability templates} for cloud and on-prem deployments, integrating \textbf{NVIDIA DGCM} to capture \textbf{ECC error rates, thermal metrics, fan speeds, and GPU hardware health telemetry} across heterogeneous GPU providers.}
+    \resumeItemListEnd
+
+\resumeSubHeadingListEnd
+
+%-----------EDUCATION-----------
+\section{Education}
+\resumeSubHeadingListStart
+\resumeSubheading
+{REVA University}{2021 -- 2025}
+{BTech. Computer Science and Systems Engineering}{CGPA: 8.7}
+\resumeSubHeadingListEnd
+
+\end{document}

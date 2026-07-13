@@ -1,0 +1,21 @@
+skills: []
+jobs:
+- id: meity
+  bullets:
+  - OS_AI_01
+- id: GoQuant
+  bullets:
+  - GQ_AI_01
+  - GQ_RL_01
+  - GQ_FE_02
+  - GQ_AI_02
+- id: Calix
+  bullets:
+  - CX_FE_01
+projects:
+- id: Floci
+  bullets:
+  - F_GKE_01
+- id: tuna_metrics
+  bullets:
+  - TM_OBS_02

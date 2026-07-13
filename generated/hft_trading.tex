@@ -1,0 +1,171 @@
+%-------------------------
+% Resume in LaTeX (Compact ATS-friendly version)
+%-------------------------
+
+\documentclass[letterpaper,11pt]{article}
+
+\usepackage[empty]{fullpage}
+\usepackage{titlesec}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+\usepackage{fancyhdr}
+\usepackage[english]{babel}
+\usepackage{tabularx}
+\input{glyphtounicode}
+
+\pagestyle{fancy}
+\fancyhf{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+
+%-------------------------
+% Margins (tight)
+%-------------------------
+\addtolength{\oddsidemargin}{-0.55in}
+\addtolength{\evensidemargin}{-0.55in}
+\addtolength{\textwidth}{1.1in}
+\addtolength{\topmargin}{-0.55in}
+\addtolength{\textheight}{1.1in}
+
+\raggedright
+\raggedbottom
+\pdfgentounicode=1
+\setlength{\tabcolsep}{0in}
+
+%-------------------------
+% Section formatting
+%-------------------------
+\titleformat{\section}
+  {\vspace{-8pt}\scshape\raggedright\large}
+  {}{0em}{}[\titlerule \vspace{-8pt}]
+
+%-------------------------
+% Custom commands
+%-------------------------
+
+\newcommand{\resumeSubHeadingListStart}{
+\begin{itemize}[leftmargin=0pt,label={},itemsep=8pt]
+}
+\newcommand{\resumeSubHeadingListEnd}{\end{itemize}}
+
+\newcommand{\resumeItemListStart}{
+\begin{itemize}[leftmargin=*,itemsep=0pt]
+}
+
+\newcommand{\resumeItemListEnd}{
+  \end{itemize}\vspace{-4pt}
+}
+
+\newcommand{\resumeSubheading}[4]{
+\item
+\textbf{#3} \hfill #2\\
+\textbf{#1} \hfill \textit{#4}
+\vspace{-2pt}
+}
+
+\newcommand{\resumeItem}[1]{
+  \item \small{#1}
+}
+
+\newcommand{\resumeProject}[3]{
+\item
+\textbf{#1} \hfill #3\\
+\textit{#2}
+\vspace{-2pt}
+}
+
+%-------------------------
+% Resume starts here
+%-------------------------
+
+\begin{document}
+
+%-------------------------
+% HEADER
+%-------------------------
+\begin{center}
+{\Large \textbf{Shivam Jain}}\\
+Bengaluru, India \ | \ shivamjain.dev@gmail.com \ | \ +91 88618 30388 \ | \ \href{https://shivamja.in}{shivamja.in}\\
+\href{https://github.com/shivam-jainn}{github.com/shivam-jainn} \ | \ \href{https://linkedin.com/in/shivamjainn}{linkedin.com/in/shivamjainn}
+\end{center}
+\vspace{-8pt}
+
+%-------------------------
+% EXPERIENCE
+%-------------------------
+\section{Experience}
+\resumeSubHeadingListStart
+    \resumeSubheading
+    {GoQuant}{Jan 2025 -- Present}
+    {Founding Engineer}{Remote}
+    \resumeItemListStart
+    \resumeItem{Built a \textbf{multi tenant pretrade risk engine} to enforce margin, leverage, and exposure limits per team across the org, running \textbf{multithreaded} checks to keep \textbf{low latency} and prevent duplicate, invalid trades and risk exposure in \textbf{Rust}.}
+    \resumeItem{Implemented \textbf{trailing stop loss execution logic} in the OEMS, integrating with realtime market data feeds for dynamic updates to stop loss exit pricing while \textbf{maintaining low latency near 15ms} .}
+    \resumeItem{Built and managed a \textbf{Kubernetes microservices platform} for \textbf{post trade processing and market data distribution}, with horizontally scalable services.}
+    \resumeItem{Built \textbf{Terraform modules for multi cloud environments (GCP, AWS, Azure)} to deploy trading infrastructure within institutional client VPCs, enabling reproducible, one-command deployments with ArgoCD workflows}
+    \resumeItem{Resolved a \textbf{production trading outage} caused by symbol mismatches across Redis, backend, and CCXT, restoring execution within \textbf{45 minutes} by fixing cache invalidation logic.}
+    \resumeItemListEnd
+
+    \resumeSubheading
+    {Calix}{Jun 2024 -- Jan 2025}
+    {Software Engineer Intern (Cloud \& Automation)}{Bengaluru, India}
+    \resumeItemListStart
+    \resumeItem{\textbf{Improved maintainability of internal engineering tools} by migrating legacy PHP applications to a modern \textbf{React + FastAPI} architecture to maintain Jira automations with CI pipelines.}
+    \resumeItem{\textbf{Automated recovery workflows for 200+ build agents} using \textbf{Ansible and Bash}, reducing manual intervention and improving CI infrastructure reliability.}
+    \resumeItemListEnd
+
+    \resumeSubheading
+    {MEITY x DMP 25}{Jun 2024 -- Sep 2024}
+    {Open Source Contributor}{India}
+    \resumeItemListStart
+    \resumeItem{\textbf{Built a natural-language-to-SQL querying system} using LLMs and RAG, enabling query generation and execution across multiple SQL databases.}
+    \resumeItem{\textbf{Implemented Redis-based message queuing} for bulk messaging and webhook-driven pixel tracking to support asynchronous event processing.}
+    \resumeItem{\textbf{Developed an IMAP-based email ingestion pipeline} that transformed traditional email workflows into a chat-style interface with backend processing.}
+    \resumeItem{\textbf{Integrated an open-source no-code email editor with AWS S3} for asset storage, accelerating development by leveraging existing tooling.}
+    \resumeItemListEnd
+
+\resumeSubHeadingListEnd
+
+%-----------SKILLS-----------
+\section*{Technical Skills}
+\textbf{Languages:} Rust, Go, Python, TypeScript, C++
+
+\textbf{Systems \& Low-Latency:} Multithreading, Pre-Trade Risk Engines, OEMS Logic, Memory Optimization, Cache Invalidation
+
+\textbf{Infrastructure \& Distributed Systems:} Kubernetes, Docker, Terraform, Ansible, Linux, Helm, ArgoCD, Microservices
+
+\textbf{Observability \& Telemetry:} Prometheus, Grafana, NVIDIA DGCM, Hardware Telemetry (ECC, Thermals), Systems Metrics
+
+\textbf{Datastores:} Redis, PostgreSQL, MongoDB, Message Queues
+
+
+%-------------------------
+% PROJECTS
+%-------------------------
+\section{Projects}
+\resumeSubHeadingListStart
+    \resumeProject
+    {Tuna Metrics : Open Source contributions to Tuna project}{Python, Nvidia DGCM}{Nov 2024 -- Present}
+    \resumeItemListStart
+    \resumeItem{Built \textbf{code-driven observability infrastructure} across the entire repository, standardizing metrics collection and telemetry interfaces across multiple modules and execution environments.}
+    \resumeItem{Developed \textbf{provider-agnostic GPU fleet observability templates} for cloud and on-prem deployments, integrating \textbf{NVIDIA DGCM} to capture \textbf{ECC error rates, thermal metrics, fan speeds, and GPU hardware health telemetry} across heterogeneous GPU providers.}
+    \resumeItemListEnd
+
+    \resumeProject
+    {Intui : Interview rubber duck ! AI led interview practice}{Docker, Google Cloud Run, Next.js}{Nov 2024 -- Present}
+    \resumeItemListStart
+    \resumeItem{Built a \textbf{story based Data Structure and Algorithms learning platform} with a \textbf{secure code execution engine}, using Docker sandboxing on \textbf{Google Cloud Run} to enable fully serverless, on-demand execution with zero idle cost.}
+    \resumeItem{Designed an architecture with dynamically spawned isolated containers from \textbf{Google Container Registry}, \textbf{implementing rate limiting, authentication, and execution controls. }}
+    \resumeItemListEnd
+
+\resumeSubHeadingListEnd
+
+%-----------EDUCATION-----------
+\section{Education}
+\resumeSubHeadingListStart
+\resumeSubheading
+{REVA University}{2021 -- 2025}
+{BTech. Computer Science and Systems Engineering}{CGPA: 8.7}
+\resumeSubHeadingListEnd
+
+\end{document}

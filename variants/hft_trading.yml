@@ -1,0 +1,42 @@
+output_name: "Shivam_Jain_HFT_Infra_Resume"
+
+skills:
+  - category: "Languages"
+    items: "Rust, Go, Python, TypeScript, C++"
+  - category: "Systems & Low-Latency"
+    items: "Multithreading, Pre-Trade Risk Engines, OEMS Logic, Memory Optimization, Cache Invalidation"
+  - category: "Infrastructure & Distributed Systems"
+    items: "Kubernetes, Docker, Terraform, Ansible, Linux, Helm, ArgoCD, Microservices"
+  - category: "Observability & Telemetry"
+    items: "Prometheus, Grafana, NVIDIA DGCM, Hardware Telemetry (ECC, Thermals), Systems Metrics"
+  - category: "Datastores"
+    items: "Redis, PostgreSQL, MongoDB, Message Queues"
+
+jobs:
+  - id: GoQuant
+    bullets:
+      - GQ_TR_02
+      - GQ_TR_01
+      - GQ_IF_01
+      - GQ_IF_02
+      - GQ_RL_01
+  - id: Calix
+    bullets:
+      - CX_FE_01
+      - CX_IF_01
+  - id: meity
+    bullets:
+      - OS_AI_01
+      - OS_BE_01
+      - OS_BE_02
+      - OS_FE_01
+
+projects:
+  - id: tuna_metrics
+    bullets:
+      - TM_OBS_01
+      - TM_OBS_02
+  - id: intui
+    bullets:
+      - IN_BE_01
+      - IN_IF_01

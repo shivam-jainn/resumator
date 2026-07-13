@@ -1,0 +1,51 @@
+output_name: "Shivam_Jain_Crypto_Backend_Resume"
+
+jobs:
+  - id: GoQuant
+    bullets:
+      - GQ_CB_01
+      - GQ_CB_02
+      - GQ_CF_01
+      - GQ_IF_01
+      - GQ_IF_02
+      - GQ_RL_01
+      - GQ_TR_02
+      - GQ_TR_01
+      - GQ_PD_01
+      - GQ_AI_01
+      - GQ_FE_01
+      - GQ_FE_02
+
+  - id: Calix
+    bullets:
+      - CX_FE_01
+      - CX_IF_01
+
+  - id: meity
+    bullets:
+      - OS_BE_01
+      - OS_BE_02
+      - OS_AI_01
+      - OS_FE_01
+
+projects:
+  - id: intui
+    bullets:
+      - IN_BE_01
+      - IN_IF_01
+
+skills:
+  - category: "Languages"
+    items: "Go, Rust, Python, TypeScript"
+
+  - category: "Blockchain"
+    items: "Ethereum, Solana, EVM, Blockchain Indexing, RPC Integrations, DeFi"
+
+  - category: "Backend"
+    items: "FastAPI, Gin, Express.js, REST APIs, WebSockets"
+
+  - category: "Datastores"
+    items: "PostgreSQL, Redis, MongoDB"
+
+  - category: "Infrastructure"
+    items: "Docker, Kubernetes, Terraform, AWS, GCP"

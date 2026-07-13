@@ -1,0 +1,7 @@
+tuna_metrics:
+  name: 'Tuna Metrics : Open Source contributions to Tuna project'
+  technologies: 'Python, Nvidia DGCM'
+  date: 'Nov 2024 -- Present'
+  bullets:
+    TM_OBS_01: 'Built \textbf{code-driven observability infrastructure} across the entire repository, standardizing metrics collection and telemetry interfaces across multiple modules and execution environments.'
+    TM_OBS_02: 'Developed \textbf{provider-agnostic GPU fleet observability templates} for cloud and on-prem deployments, integrating \textbf{NVIDIA DGCM} to capture \textbf{ECC error rates, thermal metrics, fan speeds, and GPU hardware health telemetry} across heterogeneous GPU providers.'

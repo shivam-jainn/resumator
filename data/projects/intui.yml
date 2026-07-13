@@ -1,0 +1,7 @@
+intui:
+  name: 'Intui : Interview rubber duck ! AI led interview practice'
+  technologies: 'Docker, Google Cloud Run, Next.js'
+  date: 'Nov 2024 -- Present'
+  bullets:
+    IN_BE_01: 'Built a \textbf{story based Data Structure and Algorithms learning platform} with a \textbf{secure code execution engine}, using Docker sandboxing on \textbf{Google Cloud Run} to enable fully serverless, on-demand execution with zero idle cost.'
+    IN_IF_01: 'Designed an architecture with dynamically spawned isolated containers from \textbf{Google Container Registry}, \textbf{implementing rate limiting, authentication, and execution controls. }'

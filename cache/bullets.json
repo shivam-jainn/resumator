@@ -1,0 +1,240 @@
+{
+  "CX_FE_01": {
+    "id": "CX_FE_01",
+    "entity": "Calix",
+    "type": "job",
+    "source_file": "/Users/shivamjain/Development/resumator/data/jobs/calix.yml",
+    "text": "\\textbf{Improved maintainability of internal engineering tools} by migrating legacy PHP applications to a modern \\textbf{React + FastAPI} architecture to maintain Jira automations with CI pipelines."
+  },
+  "CX_IF_01": {
+    "id": "CX_IF_01",
+    "entity": "Calix",
+    "type": "job",
+    "source_file": "/Users/shivamjain/Development/resumator/data/jobs/calix.yml",
+    "text": "\\textbf{Automated recovery workflows for 200+ build agents} using \\textbf{Ansible and Bash}, reducing manual intervention and improving CI infrastructure reliability."
+  },
+  "GQ_INFRA_01": {
+    "id": "GQ_INFRA_01",
+    "entity": "GoQuant",
+    "type": "job",
+    "source_file": "/Users/shivamjain/Development/resumator/data/jobs/goquant.yml",
+    "text": "\\textbf{Built Terraform/Terragrunt modules for multi-cloud trading infrastructure} across AWS and GCP, provisioning Kubernetes clusters, networking, IAM, ingress/egress gateways, and client environments through reproducible GitOps deployments using ArgoCD, Helm, and Karpenter."
+  },
+  "GQ_INFRA_02": {
+    "id": "GQ_INFRA_02",
+    "entity": "GoQuant",
+    "type": "job",
+    "source_file": "/Users/shivamjain/Development/resumator/data/jobs/goquant.yml",
+    "text": "\\textbf{Reduced infrastructure costs by \\$31.6K+ annually} by building a cross-platform x86-to-ARM migration pipeline for C++/Rust trading systems and optimizing AWS compute, ECS, RDS, and Aurora workloads."
+  },
+  "GQ_INFRA_03": {
+    "id": "GQ_INFRA_03",
+    "entity": "GoQuant",
+    "type": "job",
+    "source_file": "/Users/shivamjain/Development/resumator/data/jobs/goquant.yml",
+    "text": "\\textbf{Provided primary operational support for cloud and bare-metal trading infrastructure}, performing incident triage, root cause analysis, and restoring trading operations within 45 minutes during critical production outages."
+  },
+  "GQ_TRADING_01": {
+    "id": "GQ_TRADING_01",
+    "entity": "GoQuant",
+    "type": "job",
+    "source_file": "/Users/shivamjain/Development/resumator/data/jobs/goquant.yml",
+    "text": "\\textbf{Built a low-latency pre-trade risk engine} supporting \\textbf{\\$100M+ trading volume}, enforcing margin sufficiency, leverage limits, position exposure, fat-finger checks, and duplicate-order prevention across multiple margin models and exchanges."
+  },
+  "GQ_TRADING_02": {
+    "id": "GQ_TRADING_02",
+    "entity": "GoQuant",
+    "type": "job",
+    "source_file": "/Users/shivamjain/Development/resumator/data/jobs/goquant.yml",
+    "text": "\\textbf{Designed unified margin and leverage infrastructure} supporting isolated, cross, portfolio, single-asset, and multi-asset account models across 20+ exchanges while standardizing exchange-specific workflows."
+  },
+  "GQ_TRADING_03": {
+    "id": "GQ_TRADING_03",
+    "entity": "GoQuant",
+    "type": "job",
+    "source_file": "/Users/shivamjain/Development/resumator/data/jobs/goquant.yml",
+    "text": "\\textbf{Developed exchange connectivity and execution infrastructure} for a multi-exchange OEMS, integrating REST and WebSocket APIs for market data ingestion, order routing, execution tracking, and account synchronization across 20+ trading venues."
+  },
+  "GQ_TRADING_04": {
+    "id": "GQ_TRADING_04",
+    "entity": "GoQuant",
+    "type": "job",
+    "source_file": "/Users/shivamjain/Development/resumator/data/jobs/goquant.yml",
+    "text": "\\textbf{Reverse engineered undocumented exchange workflows} through API analysis, source code inspection, protocol specifications, and blockchain interactions, including recreating dYdX margin and leverage operations where public documentation was incomplete."
+  },
+  "GQ_TRADING_05": {
+    "id": "GQ_TRADING_05",
+    "entity": "GoQuant",
+    "type": "job",
+    "source_file": "/Users/shivamjain/Development/resumator/data/jobs/goquant.yml",
+    "text": "\\textbf{Implemented algorithmic execution and risk-management workflows} including TWAP, VWAP, trailing stop-loss, and exchange-specific execution logic integrated with real-time market data feeds."
+  },
+  "GQ_TRADING_06": {
+    "id": "GQ_TRADING_06",
+    "entity": "GoQuant",
+    "type": "job",
+    "source_file": "/Users/shivamjain/Development/resumator/data/jobs/goquant.yml",
+    "text": "\\textbf{Researched trading mechanisms across 20+ exchanges} including Binance, OKX, Bybit, Coinbase, Kraken, KuCoin, Hyperliquid, and dYdX, comparing margin frameworks, leverage models, liquidation systems, fee structures, and risk controls to standardize trading behavior across venues."
+  },
+  "GQ_ANALYTICS_01": {
+    "id": "GQ_ANALYTICS_01",
+    "entity": "GoQuant",
+    "type": "job",
+    "source_file": "/Users/shivamjain/Development/resumator/data/jobs/goquant.yml",
+    "text": "\\textbf{Built real-time post-trade analytics and reconciliation infrastructure} using FastAPI, PostgreSQL, WebSockets, and React to validate executions, positions, balances, and fees across 20+ exchanges while detecting exchange-to-internal state mismatches."
+  },
+  "GQ_ANALYTICS_02": {
+    "id": "GQ_ANALYTICS_02",
+    "entity": "GoQuant",
+    "type": "job",
+    "source_file": "/Users/shivamjain/Development/resumator/data/jobs/goquant.yml",
+    "text": "\\textbf{Processed and reconciled trading activity across 20+ exchanges}, validating execution reports, position states, balances, and fee calculations to maintain portfolio accuracy and operational auditability."
+  },
+  "GQ_ANALYTICS_03": {
+    "id": "GQ_ANALYTICS_03",
+    "entity": "GoQuant",
+    "type": "job",
+    "source_file": "/Users/shivamjain/Development/resumator/data/jobs/goquant.yml",
+    "text": "\\textbf{Optimized analytics workloads} through PostgreSQL query tuning, indexing strategies, rolling aggregations, and Redis-backed caching, reducing metadata retrieval latency by \\textbf{60\\%} for 3,000+ instruments per exchange."
+  },
+  "GQ_AI_INFRA_01": {
+    "id": "GQ_AI_INFRA_01",
+    "entity": "GoQuant",
+    "type": "job",
+    "source_file": "/Users/shivamjain/Development/resumator/data/jobs/goquant.yml",
+    "text": "\\textbf{Deployed and operated MoE LLMs up to 27B parameters} using vLLM, tensor parallelism, and multi-GPU infrastructure for internal development teams and institutional clients through customer-hosted and on-prem deployments."
+  },
+  "GQ_AI_INFRA_02": {
+    "id": "GQ_AI_INFRA_02",
+    "entity": "GoQuant",
+    "type": "job",
+    "source_file": "/Users/shivamjain/Development/resumator/data/jobs/goquant.yml",
+    "text": "\\textbf{Designed a context optimization framework for long-running AI agents} using hierarchical summarization, vectorized memory, and Qdrant-based retrieval, reducing token consumption and inference costs by \\textbf{30--60\\%}."
+  },
+  "GQ_AI_INFRA_03": {
+    "id": "GQ_AI_INFRA_03",
+    "entity": "GoQuant",
+    "type": "job",
+    "source_file": "/Users/shivamjain/Development/resumator/data/jobs/goquant.yml",
+    "text": "\\textbf{Built evaluation, observability, and inference infrastructure for AI systems} using LLM-as-a-Judge pipelines, conversation datasets, trace collection, GPU scheduling, and regression detection frameworks for production agent and voice applications."
+  },
+  "GQ_AI_PRODUCT_01": {
+    "id": "GQ_AI_PRODUCT_01",
+    "entity": "GoQuant",
+    "type": "job",
+    "source_file": "/Users/shivamjain/Development/resumator/data/jobs/goquant.yml",
+    "text": "\\textbf{Built a production GenAI trading copilot} enabling natural-language access to 100+ internal trading APIs using agentic workflows, OpenAPI retrieval, semantic reranking, server-driven UI generation, human-in-the-loop clarification, and multi-model orchestration through LiteLLM."
+  },
+  "GQ_AI_PRODUCT_02": {
+    "id": "GQ_AI_PRODUCT_02",
+    "entity": "GoQuant",
+    "type": "job",
+    "source_file": "/Users/shivamjain/Development/resumator/data/jobs/goquant.yml",
+    "text": "\\textbf{Built a Cursor-like AI workstation for traders and quants} where autonomous agents collaborated on market research, strategy generation, execution, and backtesting, reducing quantitative strategy development time by \\textbf{40\\%}."
+  },
+  "GQ_AI_PRODUCT_03": {
+    "id": "GQ_AI_PRODUCT_03",
+    "entity": "GoQuant",
+    "type": "job",
+    "source_file": "/Users/shivamjain/Development/resumator/data/jobs/goquant.yml",
+    "text": "\\textbf{Designed a secure credential brokerage platform} using Go and OpenBao, abstracting exchange API credentials behind internal identities while providing auditing, account allocation, access control, and transaction traceability."
+  },
+  "GQ_FRONTEND_01": {
+    "id": "GQ_FRONTEND_01",
+    "entity": "GoQuant",
+    "type": "job",
+    "source_file": "/Users/shivamjain/Development/resumator/data/jobs/goquant.yml",
+    "text": "\\textbf{Optimized real-time trading interfaces processing 300+ WebSocket updates per minute} through Canvas rendering, bounded queues, rendering optimizations, and memory management techniques, eliminating UI lag and memory leaks."
+  },
+  "GQ_FRONTEND_02": {
+    "id": "GQ_FRONTEND_02",
+    "entity": "GoQuant",
+    "type": "job",
+    "source_file": "/Users/shivamjain/Development/resumator/data/jobs/goquant.yml",
+    "text": "\\textbf{Reduced frontend memory consumption by 60\\%, build times from 25 minutes to 3 minutes, and release bugs from 8 $\\rightarrow$ 0 per cycle} by redesigning frontend architecture, introducing 600+ automated tests, and implementing performance-focused build pipelines."
+  },
+  "GQ_FRONTEND_03": {
+    "id": "GQ_FRONTEND_03",
+    "entity": "GoQuant",
+    "type": "job",
+    "source_file": "/Users/shivamjain/Development/resumator/data/jobs/goquant.yml",
+    "text": "\\textbf{Built end-to-end testing, CI/CD, and stress-testing frameworks} using GitHub Actions, Playwright, remote caching, and high-frequency workload simulation to improve release reliability and identify scalability bottlenecks before production deployment."
+  },
+  "GQ_PLATFORM_01": {
+    "id": "GQ_PLATFORM_01",
+    "entity": "GoQuant",
+    "type": "job",
+    "source_file": "/Users/shivamjain/Development/resumator/data/jobs/goquant.yml",
+    "text": "\\textbf{Developed a lending and borrowing platform} using FastAPI and Next.js supporting loan requests, lender matching, APY configuration, collateral management, repayment tracking, and complete loan lifecycle workflows through scalable APIs."
+  },
+  "GQ_PLATFORM_02": {
+    "id": "GQ_PLATFORM_02",
+    "entity": "GoQuant",
+    "type": "job",
+    "source_file": "/Users/shivamjain/Development/resumator/data/jobs/goquant.yml",
+    "text": "\\textbf{Built reusable internal platform components and services} supporting trading, analytics, infrastructure automation, and AI workflows across multiple teams and production environments."
+  },
+  "OS_AI_01": {
+    "id": "OS_AI_01",
+    "entity": "meity",
+    "type": "job",
+    "source_file": "/Users/shivamjain/Development/resumator/data/jobs/meity.yml",
+    "text": "\\textbf{Built a natural-language-to-SQL querying system} using LLMs and RAG, enabling query generation and execution across multiple SQL databases."
+  },
+  "OS_BE_01": {
+    "id": "OS_BE_01",
+    "entity": "meity",
+    "type": "job",
+    "source_file": "/Users/shivamjain/Development/resumator/data/jobs/meity.yml",
+    "text": "\\textbf{Implemented Redis-based message queuing} for bulk messaging and webhook-driven pixel tracking to support asynchronous event processing."
+  },
+  "OS_BE_02": {
+    "id": "OS_BE_02",
+    "entity": "meity",
+    "type": "job",
+    "source_file": "/Users/shivamjain/Development/resumator/data/jobs/meity.yml",
+    "text": "\\textbf{Developed an IMAP-based email ingestion pipeline} that transformed traditional email workflows into a chat-style interface with backend processing."
+  },
+  "OS_FE_01": {
+    "id": "OS_FE_01",
+    "entity": "meity",
+    "type": "job",
+    "source_file": "/Users/shivamjain/Development/resumator/data/jobs/meity.yml",
+    "text": "\\textbf{Integrated an open-source no-code email editor with AWS S3} for asset storage, accelerating development by leveraging existing tooling."
+  },
+  "F_GKE_01": {
+    "id": "F_GKE_01",
+    "entity": "Floci",
+    "type": "project",
+    "source_file": "/Users/shivamjain/Development/resumator/data/projects/floci.yml",
+    "text": "Built a \\textbf{driver-agnostic GKE emulation layer} for a LocalStack GCP platform, enabling standard \\textbf{Terraform} and \\textbf{gcloud} workflows to provision and manage local Kubernetes environments through a K3D backed runtime."
+  },
+  "IN_BE_01": {
+    "id": "IN_BE_01",
+    "entity": "intui",
+    "type": "project",
+    "source_file": "/Users/shivamjain/Development/resumator/data/projects/intui.yml",
+    "text": "Built a \\textbf{story based Data Structure and Algorithms learning platform} with a \\textbf{secure code execution engine}, using Docker sandboxing on \\textbf{Google Cloud Run} to enable fully serverless, on-demand execution with zero idle cost."
+  },
+  "IN_IF_01": {
+    "id": "IN_IF_01",
+    "entity": "intui",
+    "type": "project",
+    "source_file": "/Users/shivamjain/Development/resumator/data/projects/intui.yml",
+    "text": "Designed an architecture with dynamically spawned isolated containers from \\textbf{Google Container Registry}, \\textbf{implementing rate limiting, authentication, and execution controls. }"
+  },
+  "TM_OBS_01": {
+    "id": "TM_OBS_01",
+    "entity": "tuna_metrics",
+    "type": "project",
+    "source_file": "/Users/shivamjain/Development/resumator/data/projects/tuna_metrics.yml",
+    "text": "Built \\textbf{code-driven observability infrastructure} across the entire repository, standardizing metrics collection and telemetry interfaces across multiple modules and execution environments."
+  },
+  "TM_OBS_02": {
+    "id": "TM_OBS_02",
+    "entity": "tuna_metrics",
+    "type": "project",
+    "source_file": "/Users/shivamjain/Development/resumator/data/projects/tuna_metrics.yml",
+    "text": "Developed \\textbf{provider-agnostic GPU fleet observability templates} for cloud and on-prem deployments, integrating \\textbf{NVIDIA DGCM} to capture \\textbf{ECC error rates, thermal metrics, fan speeds, and GPU hardware health telemetry} across heterogeneous GPU providers."
+  }
+}

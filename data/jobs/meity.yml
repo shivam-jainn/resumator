@@ -1,0 +1,10 @@
+meity:
+  company: 'MEITY x DMP 25'
+  date: 'Jun 2024 -- Sep 2024'
+  title: 'Open Source Contributor'
+  location: 'India'
+  bullets:
+    OS_AI_01: '\textbf{Built a natural-language-to-SQL querying system} using LLMs and RAG, enabling query generation and execution across multiple SQL databases.'
+    OS_BE_01: '\textbf{Implemented Redis-based message queuing} for bulk messaging and webhook-driven pixel tracking to support asynchronous event processing.'
+    OS_BE_02: '\textbf{Developed an IMAP-based email ingestion pipeline} that transformed traditional email workflows into a chat-style interface with backend processing.'
+    OS_FE_01: '\textbf{Integrated an open-source no-code email editor with AWS S3} for asset storage, accelerating development by leveraging existing tooling.'

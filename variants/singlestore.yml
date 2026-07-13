@@ -1,0 +1,51 @@
+output_name: "Shivam_Jain_GPU_Infrastructure_Resume"
+
+skills:
+  - category: "Languages"
+    items: "Go, Python, TypeScript"
+  
+  - category: "Infrastructure and Observability"
+    items: "AWS, GCP,Kubernetes, Docker, Terraform, Ansible, Linux, Helm, ArgoCD, Prometheus, Grafana, Kubectl"
+  
+  - category: "GPU & AI Infrastructure"
+    items: "vLLM, LLM Serving, Tensor Parallelism, NVIDIA DGCM, Ray"
+
+  - category: "Frameworks"
+    items: "NextJS,ReactJS,FastAPI,Django,Express.JS"
+
+  - category: "Datastores"
+    items: "Redis, PostgreSQL, MongoDB"
+
+jobs:
+  - id: GoQuant
+    bullets:
+      - GQ_AI_01
+      - GQ_AI_02
+      - GQ_CB_03
+      - GQ_IF_01
+      - GQ_IF_02
+      - GQ_RL_01
+      - GQ_TR_02
+
+  - id: Calix
+    bullets:
+      - CX_IF_01
+      - CX_FE_01
+  
+  - id: meity
+    bullets:
+      - OS_BE_01
+      - OS_BE_02
+      - OS_AI_01
+      - OS_FE_01
+
+projects:
+  - id: tuna_metrics
+    bullets:
+      - TM_OBS_02
+      - TM_OBS_01
+
+  - id: intui
+    bullets:
+      - IN_BE_01
+      - IN_IF_01

@@ -1,0 +1,37 @@
+jobs:
+- id: GoQuant
+  bullets:
+  - GQ_AI_02
+  - GQ_TR_01
+  - GQ_TR_02
+  - GQ_FO_01
+  - GQ_PD_01
+  - GQ_RL_01
+  - GQ_IF_01
+- id: meity
+  bullets:
+  - OS_BE_01
+  - OS_BE_02
+  - OS_FE_01
+- id: Calix
+  bullets:
+  - CX_FE_01
+  - CX_IF_01
+projects:
+- id: intui
+  bullets:
+  - IN_IF_01
+  - IN_BE_01
+- id: Floci
+  bullets:
+  - F_GKE_01
+skills:
+- category: Languages
+  items: Python, Rust, C++
+- category: Trading Systems
+  items: OEMS, Order Management, Pre-trade Risk, Market Data, Smart Order Routing,
+    Backtesting
+- category: Infrastructure
+  items: Kubernetes, Redis, PostgreSQL, Ray, Multi-threading
+- category: Tools
+  items: CCXT, AWS Spot, CloudWatch, Performance Profiling

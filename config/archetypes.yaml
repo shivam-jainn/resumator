@@ -1,0 +1,201 @@
+archetypes:
+  ai_infra:
+    primary_roles:
+      - ai_infra
+      - platform
+      - backend
+      - observability
+    primary_topics:
+      - gpu
+      - llm
+      - rag
+      - agents
+      - distributed_systems
+      - kubernetes
+      - observability
+    boost_topics:
+      - python
+      - cloud
+      - automation
+    penalize_roles:
+      - frontend
+      - blockchain
+      - trading
+    penalize_topics:
+      - blockchain
+      - low_latency
+      - market_data
+    bullet_budget:
+      jobs: 10
+      projects: 4
+
+  platform:
+    primary_roles:
+      - platform
+      - backend
+      - observability
+    primary_topics:
+      - kubernetes
+      - terraform
+      - cloud
+      - distributed_systems
+      - devops
+      - observability
+    boost_topics:
+      - automation
+      - gpu
+      - backend
+    penalize_roles:
+      - frontend
+      - blockchain
+      - trading
+    penalize_topics:
+      - trading
+      - low_latency
+      - market_data
+      - llm
+      - rag
+      - agents
+    bullet_budget:
+      jobs: 10
+      projects: 4
+
+  trading:
+    primary_roles:
+      - trading
+      - backend
+      - platform
+    primary_topics:
+      - trading
+      - low_latency
+      - market_data
+      - distributed_systems
+      - backend
+    boost_topics:
+      - rust
+      - python
+      - kubernetes
+      - cloud
+      - observability
+    penalize_roles:
+      - frontend
+      - blockchain
+      - ai_infra
+    penalize_topics:
+      - llm
+      - rag
+      - agents
+      - gpu
+    bullet_budget:
+      jobs: 12
+      projects: 3
+
+  distributed_systems:
+    primary_roles:
+      - platform
+      - backend
+      - trading
+      - observability
+    primary_topics:
+      - distributed_systems
+      - kubernetes
+      - backend
+      - cloud
+      - devops
+      - observability
+    boost_topics:
+      - automation
+      - observability
+      - low_latency
+    penalize_roles:
+      - frontend
+      - blockchain
+    penalize_topics:
+      - llm
+      - rag
+      - agents
+      - market_data
+    bullet_budget:
+      jobs: 10
+      projects: 4
+
+  backend:
+    primary_roles:
+      - backend
+      - platform
+      - trading
+      - observability
+    primary_topics:
+      - backend
+      - distributed_systems
+      - cloud
+      - devops
+      - kubernetes
+    boost_topics:
+      - automation
+      - observability
+      - python
+    penalize_roles:
+      - frontend
+    penalize_topics:
+      - llm
+      - gpu
+      - market_data
+      - low_latency
+    bullet_budget:
+      jobs: 10
+      projects: 4
+
+  hft_infrastructure:
+    primary_roles:
+      - trading
+      - platform
+      - backend
+    primary_topics:
+      - trading
+      - low_latency
+      - market_data
+      - distributed_systems
+      - rust
+    boost_topics:
+      - kubernetes
+      - observability
+      - backend
+    penalize_roles:
+      - frontend
+      - blockchain
+      - ai_infra
+    penalize_topics:
+      - llm
+      - rag
+      - agents
+      - gpu
+    bullet_budget:
+      jobs: 12
+      projects: 3
+
+# Per-entity minimum bullets
+entity_minimums:
+  GoQuant: 7
+  meity: 0
+  Calix: 0
+  tuna_metrics: 0
+  Floci: 0
+  intui: 0
+
+# Relevance floor for FORCED entity fills
+entity_minimum_floor: 5
+
+# Scoring weights
+scoring_weights:
+  role_match: 35
+  topic_jd_match: 18
+  topic_primary_match: 5
+  topic_penalize: -12
+  keyword_match: 6
+  weight_factor: 10
+  entity_diversity: 5
+  topic_diversity: 3
+  # If a bullet has ZERO keyword overlap with JD, multiply total score by this.
+  # Prevents generic "backend" bullets from scoring as high as specific ones.
+  keyword_relevance_mult: 0.4

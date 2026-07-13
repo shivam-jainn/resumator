@@ -1,0 +1,6 @@
+Floci:
+  name: 'Floci : The playwright for Infra'
+  technologies: 'Java, Quarkus, Kubernetes, K3D'
+  date: 'Jun 2026 -- Present'
+  bullets:
+    F_GKE_01: 'Built a \textbf{driver-agnostic GKE emulation layer} for a LocalStack GCP platform, enabling standard \textbf{Terraform} and \textbf{gcloud} workflows to provision and manage local Kubernetes environments through a K3D backed runtime.'

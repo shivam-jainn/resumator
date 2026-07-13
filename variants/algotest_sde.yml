@@ -1,0 +1,31 @@
+jobs:
+- id: GoQuant
+  bullets:
+  - GQ_INFRA_02
+  - GQ_PLATFORM_02
+  - GQ_TRADING_06
+  - GQ_AI_INFRA_03
+- id: meity
+  bullets:
+  - OS_BE_02
+  - OS_BE_01
+  - OS_FE_01
+- id: Calix
+  bullets:
+  - CX_IF_01
+projects:
+- id: Floci
+  bullets:
+  - F_GKE_01
+- id: intui
+  bullets:
+  - IN_BE_01
+skills:
+- category: Languages
+  items: Python, Rust, Go, JavaScript, SQL, Bash
+- category: Frameworks
+  items: FastAPI, React, Node.js
+- category: Infrastructure
+  items: Docker, Kubernetes, Redis, PostgreSQL, CI/CD, Ansible
+- category: Cloud
+  items: AWS, GCP, Cloud Run, Serverless, S3

@@ -1,0 +1,8 @@
+Calix:
+  company: 'Calix'
+  date: 'Jun 2024 -- Jan 2025'
+  title: 'Software Engineer Intern (Cloud & Automation)'
+  location: 'Bengaluru, India'
+  bullets:
+    CX_FE_01: '\textbf{Improved maintainability of internal engineering tools} by migrating legacy PHP applications to a modern \textbf{React + FastAPI} architecture to maintain Jira automations with CI pipelines.'
+    CX_IF_01: '\textbf{Automated recovery workflows for 200+ build agents} using \textbf{Ansible and Bash}, reducing manual intervention and improving CI infrastructure reliability.'
